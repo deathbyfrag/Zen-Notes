@@ -1,0 +1,5 @@
+#zen-arc-notes-new, #zen-arc-notes-split {
+  list-style-image: url("chrome://sine/content/zen-arc-notes/note/note.svg");
+  -moz-context-properties: fill;
+  fill: currentColor;
+}
