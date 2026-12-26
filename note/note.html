@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src chrome:; script-src chrome:; style-src chrome: 'unsafe-inline'; img-src chrome: data:; connect-src 'none'">
+  <title>Untitled note</title>
+  <link rel="icon" href="note.svg">
+  <link rel="stylesheet" href="note.css">
+</head>
+<body>
+  <header>
+    <span id="status" role="status"></span>
+    <button id="all">All notes</button>
+    <button id="copy">Copy Markdown</button>
+    <button id="export">Export…</button>
+    <button id="delete">Delete</button>
+  </header>
+  <aside id="library" hidden>
+    <input id="search" type="search" placeholder="Search notes" aria-label="Search notes">
+    <ul id="list"></ul>
+  </aside>
+  <main id="editor"></main>
+  <div id="slash" role="listbox" hidden></div>
+  <script src="editor.js"></script>
+</body>
+</html>

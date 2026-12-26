@@ -1,0 +1,15 @@
+[
+  {
+    "type": "dropdown",
+    "property": "zen-arc-notes.shortcut",
+    "label": "New note shortcut (add Shift to open in split view)",
+    "placeholder": false,
+    "defaultValue": "auto",
+    "options": [
+      { "value": "auto", "label": "Default (Ctrl+N on macOS, Alt+N elsewhere)" },
+      { "value": "alt", "label": "Alt/Option+N" },
+      { "value": "ctrlalt", "label": "Ctrl+Alt+N" },
+      { "value": "off", "label": "Off" }
+    ]
+  }
+]
