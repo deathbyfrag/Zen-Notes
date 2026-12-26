@@ -75,8 +75,29 @@ if (popup) {
   }
 }
 
+// The Notes tab in the Library. A failure here must not break note taking.
+let notesTab = null;
+try {
+  const { installNotesTab } = ChromeUtils.importESModule(
+    "chrome://sine/content/zen-arc-notes/library.mjs",
+    { global: "current" }
+  );
+  notesTab = installNotesTab();
+  cleanup.push(() => notesTab.destroy());
+} catch (err) {
+  console.error("[Zen Arc Notes] could not add the Library tab:", err);
+}
+
 window.__zenArcNotes = {
   newNote,
+  openLibrary() {
+    try {
+      return notesTab?.open() ?? false;
+    } catch (err) {
+      console.error("[Zen Arc Notes]", err);
+      return false;
+    }
+  },
   destroy() {
     cleanup.splice(0).forEach((fn) => fn());
     delete window.__zenArcNotes;

@@ -23,7 +23,8 @@ The profile folder is shown in `about:profiles` ("Root Directory").
 | Formatting | Markdown as you type: `# `, `- `, `1. `, `[ ] `, `> `, ` ``` `, `**bold**`, `*italic*` |
 | Block menu | Type `/` |
 | Open a link | Ctrl/Cmd+click |
-| Find an old note | **All notes** (top right of any note) |
+| Browse and search notes | **Notes** tab in Zen's Library (Alt+Shift+L), or **All notes** on any note |
+| Note actions in the Library | Right-click for background, split view or delete; Ctrl/Cmd+click opens in the background |
 | Images | Paste or drop an image file, up to 5 MB |
 | Share | **Copy Markdown** or **Export…** |
 
@@ -34,6 +35,11 @@ The shortcut can be changed in the mod's settings.
 Notes are JSON files in `<profile>/zen-arc-notes/`. Closing a tab keeps the note.
 **Delete** moves it to `zen-arc-notes/trash/`. Back up that folder: notes do not sync between devices,
 and removing the mod leaves them in place.
+
+## Library tab
+
+The **Notes** tab is built on Zen's internal Library code, tested with Zen 1.28b. A Zen update can
+break it; new notes and the editor do not depend on it.
 
 ## Not included
 

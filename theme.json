@@ -2,7 +2,7 @@
   "id": "zen-arc-notes",
   "name": "Zen Arc Notes",
   "description": "Arc-style notes that live in your Zen sidebar as tabs. Markdown shortcuts, slash menu, to-dos, local storage.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "fork": ["zen"],
   "tags": ["notes", "tabs", "productivity"],
   "style": { "chrome": "userChrome.css" },
